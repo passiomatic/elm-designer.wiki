@@ -1,4 +1,4 @@
-New to Elm Designer? 
+## New to Elm Designer? 
 Check the [One minute guide](https://github.com/passiomatic/elm-designer/wiki/One-minute-guide).
 
 ## Elm UI support
