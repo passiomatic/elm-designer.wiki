@@ -1,0 +1,67 @@
+Currently Elm Designer supports the following Elm UI elements and styling properties.
+
+## Elements
+
+* ✅ el
+* ✅ text
+* ✅ row
+* ✅ wrappedRow
+* ✅ column
+* ✅ paragraph
+* ✅ textColumn
+* ❌ link
+* ✅ image
+* ✅ button
+* ✅ checkbox
+* ✅ text
+* ✅ multiline
+* ✅ radio
+* ✅ radioRow
+* ❌ slider
+* ✅ label (coupled with form elements)
+* ❌ regions (`mainContent`, `navigation`, `heading`, `aside`, `footer`, `description`, `announce`, `announceUrgently`)
+* ❌ table 
+
+## Layout styles
+
+* ✅ `moveUp`, `moveDown`, `moveRight`, `moveLeft` 
+* ❌ `rotate`
+* ❌ `scale` 
+* ✅ `width`, `height`, `px`, `shrink`, `fill`, `fillPortion`, `maximum`, `minimum`
+* ✅ `centerX`, `centerY`, `alignLeft`, `alignRight`, `alignTop`, `alignBottom`
+* ✅ Nearby elements, only inside a common container: `above`, `below`, `onRight`, `onLeft`, `inFront`, `behindContent`
+* ✅ Padding
+* Spacing value:
+    * ✅ Within a column only Y value is used
+    * ✅ Within a row only X value is used 
+    * ✅ Within a text column both X and Y values can be used
+    * ❌ `spaceEvenly` (See https://github.com/passiomatic/elm-designer/issues/19)
+
+## Border styles
+
+* ✅ `width`, `color`, `solid`, `dashed`, `dotted`, `rounded`
+* ✅ `shadow`
+* ✅ `innerShadow`
+
+## Background styles
+
+* ✅ `color`, `image`
+* ❌ `gradient`
+
+## Text and fonts styles
+
+* ✅ Family 
+* ✅ Size
+* ✅ Weight (from `hairline` to `heavy`)
+* ✅ `italic`
+* ✅ Color
+* ✅ Spacing (`letterSpacing` and `wordSpacing`)
+* ❌ `underline` and `strike`
+* ❌ Variants (see https://package.elm-lang.org/packages/mdgriffith/elm-ui/latest/Element-Font#variant)
+* ❌ `shadow`
+* ✅ `alignmentLeft`, `alignmentRight`, `center`, `justify`
+
+## Misc. 
+
+* ❌ Text fields autofill hint (`username`, `email`, etc.) 
+* ❌ Overflow content behavior (`clip*`and `scrollbar*`)
