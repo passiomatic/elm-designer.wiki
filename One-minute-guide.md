@@ -1,5 +1,7 @@
 At startup you will be presented with a blank page in the middle of the workspace. Start dragging elements from library (on lower left of the screen) into the page. Alternatively you can use the "Insert" dropdown button. 
 
+![ui-areas](https://user-images.githubusercontent.com/56371/155542809-6fb53bf6-c1ce-41a1-a3ed-1aa592f08089.jpg)
+
 In a typical page you will likely need:
 
 ### Headings
@@ -32,7 +34,7 @@ Once uploaded you can tweak the image dimensions specifying an exact pixel value
 
 ## Tweaking the design
 
-You can tweak every element appearance using the panel on the right under the "Design" tab. 
+You can tweak every element appearance using the inspector panel on the right under the "Design" tab. 
 
 ## Code generation
 
