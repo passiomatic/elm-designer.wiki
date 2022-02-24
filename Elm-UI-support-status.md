@@ -19,7 +19,6 @@ Currently Elm Designer supports the following Elm UI elements and styling proper
 * ✅ radioRow
 * ❌ slider
 * ✅ label (coupled with form elements)
-* ❌ regions (`mainContent`, `navigation`, `heading`, `aside`, `footer`, `description`, `announce`, `announceUrgently`)
 * ❌ table 
 
 ## Layout styles
@@ -63,5 +62,6 @@ Currently Elm Designer supports the following Elm UI elements and styling proper
 
 ## Misc. 
 
+* ❌ regions (`mainContent`, `navigation`, `heading`, `aside`, `footer`, `description`, `announce`, `announceUrgently`)
 * ❌ Text fields autofill hint (`username`, `email`, etc.) 
 * ❌ Overflow content behavior (`clip*`and `scrollbar*`)
