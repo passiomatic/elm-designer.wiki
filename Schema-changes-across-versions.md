@@ -10,9 +10,9 @@ A **minor change** is considered as such when:
 * A new record field is added
 * A new custom type variant is added
 
-Every MAJOR schema change requires to adjust decoders in a significant way, so we should try to minimize such changes.
+Every MAJOR schema change requires to adjust decoders in a significant way, so we should try to minimize such changes or at least to group those into a major schema version bump.
 
-## Version 0.4.1 
+## Elm Designer version 0.4.1 
 
 * Minor change: new `Device` variant, get rid of _unused_ `DeviceModel` one ([issue #48][i48])
 
