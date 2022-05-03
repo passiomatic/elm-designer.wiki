@@ -15,7 +15,7 @@ Every MAJOR schema change requires to adjust decoders in a significant way, so w
 ## Elm Designer version 0.4.1 
 
 * Minor change: new `Device` variant, get rid of _unused_ `DeviceModel` one ([issue #48][i48])
-* Minor change: add new `ImageData` `width` and `height` fields
+* Minor change: add new `ImageData` `width`, `height` and `mimeType` fields
 
 
 [i48]: https://github.com/passiomatic/elm-designer/issues/48
