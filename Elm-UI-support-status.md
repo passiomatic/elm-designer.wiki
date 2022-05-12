@@ -19,6 +19,7 @@ Currently Elm Designer supports the following Elm UI elements and styling proper
 * ✅ radioRow
 * ❌ slider
 * ✅ label (coupled with form elements)
+* ❌ placeholder
 * ❌ table 
 
 ## Layout styles
