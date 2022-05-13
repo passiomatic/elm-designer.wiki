@@ -12,7 +12,7 @@ A **minor change** is considered as such when:
 
 Every MAJOR schema change requires to adjust decoders in a significant way, so we should try to minimize such changes or at least to group those into a major schema version bump.
 
-With `elm-codec` we can add new fields using `Maybe`'s or `withDefault`: e.g. https://ellie-app.com/htX5m7yc42ga1 
+With `elm-codec` we can add new fields using `Maybe`'s or `withDefault`: e.g. https://ellie-app.com/htX8jTy7nMta1
 
 ## Elm Designer version 0.4.1 
 
