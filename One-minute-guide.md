@@ -30,7 +30,7 @@ By default elements will be stacked vertically. In other words, each page itself
 
 Drop images from your file system into a container element (e.g. page, row, column, etc.), they will be automatically uploaded to the cloud and will remain available for 180 days. 
 
-Once uploaded you can tweak the image dimensions specifying an exact pixel value or using the fit/fill strategy.
+By default the image will fill to the width of the parent container without overstretch itself.
 
 ## Tweaking the design
 
