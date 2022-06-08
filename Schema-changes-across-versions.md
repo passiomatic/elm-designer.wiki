@@ -5,12 +5,12 @@ With time we _may_ drop support for older schemas, e.g.: we are at version 6 and
 A **MAJOR change** is considered as such when: 
 
 * A record field is deleted or renamed
-* There's a fundamental type change, e.g.: `fontColor : Local Color` becomes `fontColor : Animated (Local Color)`
+* There's a fundamental type change, e.g.: `fontColor : Local Color` becomes `fontColor : Animated (Local Color)`, a previously used custom type variant is removed
 
 A **minor change** is considered as such when:
 
 * A new record field is added
-* A new custom type variant is added
+* A new custom type variant is added or a unused custom type variant is removed
 
 Every MAJOR schema change requires to adjust decoders in a significant way, so we should try to minimize such changes or at least to group those into a major schema version bump.
 
