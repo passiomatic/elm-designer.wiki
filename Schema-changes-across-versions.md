@@ -1,4 +1,6 @@
-Changes to the document serialization structure will be documented here. Initial schema version is 4 (the numbering includes the old Electron releases).
+Changes to the document serialization structure. Initial schema version is 4 (the numbering includes the old Electron releases). The goal is to support transparently schema changes (starting from version 4) within the web app, providing default values and ad-hoc JSON decoders.
+
+With time we _may_ drop support for older schemas, e.g.: we are at version 6 and we don't support loading documents with version 4.
 
 A **MAJOR change** is considered as such when: 
 
