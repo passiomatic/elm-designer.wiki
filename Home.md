@@ -1,5 +1,5 @@
 ## New to Elm Designer? 
-Check the [quick guide](https://github.com/passiomatic/elm-designer/wiki/quick guide).
+Check the [quick guide](https://github.com/passiomatic/elm-designer/wiki/Quick-guide).
 
 ## Elm UI support
 Check [Elm UI support status](https://github.com/passiomatic/elm-designer/wiki/Elm-UI-support-status).
