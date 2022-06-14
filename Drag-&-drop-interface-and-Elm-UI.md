@@ -8,7 +8,7 @@ These in Elm UI are not direct children of the parent element. Instead, such ele
 
 Technically an element above another doesn't have a parent-child relation with the latter. For now Elm Designer needs a common parent to position one element relative to its siblings.
 
-## Text inputs, sliders 
+## Text inputs and sliders 
 
 Input widgets are generally made of multiple pieces, typically a input plus a label, which sometimes has a `Label msg` type (https://package.elm-lang.org/packages/mdgriffith/elm-ui/latest/Element-Input#text)  while other times has a `Element msg` type (https://package.elm-lang.org/packages/mdgriffith/elm-ui/latest/Element-Input#button). 
 
