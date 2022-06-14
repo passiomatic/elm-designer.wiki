@@ -11,3 +11,4 @@ These notes aims to explore various aspects of the current Elm Designer implemen
 
 * [How client and server communicates](https://github.com/passiomatic/elm-designer/wiki/Client-server-Document-REST-API)
 * [How document schema changes across versions](https://github.com/passiomatic/elm-designer/wiki/Schema-changes-across-versions)
+* [How the drag & drop UI maps to Elm UI](https://github.com/passiomatic/elm-designer/wiki/Drag-&-drop-interface-and-Elm-UI)
