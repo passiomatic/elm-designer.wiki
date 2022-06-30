@@ -4,9 +4,11 @@ There are a few odds things that do not fit this tree model and this causes disc
 
 ## Nearby elements (above, left, etc.) 
 
-These in Elm UI are not direct children of the parent element. Instead, such elements are added as attributes, using the `above` and similar functions: https://package.elm-lang.org/packages/mdgriffith/elm-ui/latest/Element#above. It is not clear how to represent this scenario in the outline UI. 
+These in Elm UI are not direct children of the parent element. Instead, such elements are added as attributes, using the `above` and similar functions: https://package.elm-lang.org/packages/mdgriffith/elm-ui/latest/Element#above. 
 
-Technically an element above another doesn't have a parent-child relation with the latter. For now Elm Designer needs a common parent to position one element relative to its siblings.
+Currently it is not clear how to represent this scenario in the outline UI. An element _above_ another doesn't have a parent-child relation with the latter. For now Elm Designer needs a common parent to position one element relative to its siblings.
+
+One could envision a way to "link" two different UI elements and tell the editor to place one of those elements above, to the right, to the left, in front, etc. However, this would look strange because at DOM level both need to be close to each other. 
 
 ## Text inputs and sliders 
 
