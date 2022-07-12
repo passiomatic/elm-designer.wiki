@@ -16,7 +16,11 @@ Every MAJOR schema change requires to adjust decoders in a significant way, so w
 
 **Note**: With `elm-codec` we can add new fields using `Maybe`'s or `withDefault`: e.g. https://ellie-app.com/htX8jTy7nMta1
 
-## Elm Designer version 0.4.1 
+## Version 0.4.2
+
+🎉 No schema changes. 
+
+## Version 0.4.1 
 
 * Minor change: new `Device` variant, get rid of _unused_ `DeviceModel` one ([issue #48][i48])
 * Minor change: add new `ImageData` `width`, `height` and `mimeType` fields
