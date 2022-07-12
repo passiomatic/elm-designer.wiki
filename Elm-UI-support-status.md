@@ -65,5 +65,6 @@ Currently Elm Designer supports the following Elm UI elements and styling proper
 
 * ❌ regions (`mainContent`, `navigation`, `heading`, `aside`, `footer`, `description`, `announce`, `announceUrgently`)
 * ❌ `alpha`/`transparent`
+* ❌ `pointer` 
 * ❌ Text fields autofill hint (`username`, `email`, etc.) 
 * ❌ Overflow content behavior (`clip*`and `scrollbar*`)
