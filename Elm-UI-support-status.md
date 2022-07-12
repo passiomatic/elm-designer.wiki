@@ -2,7 +2,7 @@ Currently Elm Designer supports the following Elm UI elements and styling proper
 
 ## Elements
 
-* ✅ el
+* ❌ el (you don't add this directly, there is always a more concrete library element to pick from)
 * ✅ text
 * ✅ row
 * ✅ wrappedRow
