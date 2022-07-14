@@ -23,7 +23,7 @@ Elm Designer groups these pieces together and emit the most common usage: an inp
 
 The function `ElmUI.wrapElement` is called for every document node during rendering. This is done to draw a selection around the selected node more easily. This is omitted in the code generation step. 
 
-Initially, the selection border was done using solely CSS trickery such as `:after` and `:before` pseudo elements. However, this was interfering with Elm UI in certain circumstances, since Elm UI too uses such pseudo elements. Also if we want to draw UI drag anchors we definitely need concrete DOM elements to attach events. 
+Initially, the selection border was done using solely CSS trickery such as `:after` and `:before` pseudo elements our using `outline`. However, this was interfering with Elm UI in certain circumstances, since Elm UI too uses such pseudo elements (check also the way it renders input elements). Also if we want to draw UI drag anchors we definitely need concrete DOM elements to attach events. 
 
 This setup works mostly fine, except for certain edge-cases like https://github.com/passiomatic/elm-designer/issues/59.  
 
