@@ -2,9 +2,9 @@
 
 ## Get a single document
 
-GET `domain.com/d/documentId`
+GET `domain.com/documents/{documentId}`
 
-Return the given serialized document, ready to be deserelized by the Elm client:
+Return the given JSON document, ready to be deserialized by the Elm client:
 
     {
         "schemaVersion": 4,
@@ -24,7 +24,7 @@ Return the given serialized document, ready to be deserelized by the Elm client:
 
 ## Get a list of user documents
 
-GET `domain.com/u/userId`
+GET `domain.com/users/{userId}/documents`
 
 Return a list of document ID's:
 
@@ -41,13 +41,13 @@ We include the `lastUpdatedOn` so we can convert it in something more readable (
 
 # Save a new docuemnt 
 
-POST `domain.com/d/new` ...BODY...
+POST `domain.com/documents/new` ...BODY...
 
 Save a new document. Serve will reply with the new document URL.
 
 # Update a new document
 
-PUT `domain.com/d/documentId` ...BODY...
+PUT `domain.com/documents/{documentId}` ...BODY...
 
 Replace an exiting document with its new version.
 
