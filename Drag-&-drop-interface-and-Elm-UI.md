@@ -1,6 +1,6 @@
 Using the drag & drop interface for Elm Designer works mostly fine. A lot of Elm UI primitives are written naturally as a multi-way tree and are translated at runtime to the browser DOM tree.  
 
-There are a few odds things that do not fit this tree model and this causes discrepancies in the editor. 
+There are a few odds things that do not fit this tree model and this causes inconsistencies in the editor. 
 
 ## Nearby elements (above, left, etc.) 
 
