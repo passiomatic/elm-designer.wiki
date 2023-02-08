@@ -46,10 +46,7 @@ The outline view on the upper left of the application window shows your document
 
 ## Saving you work
 
-Every few seconds the workspace is saved on your browser local storage. A future development will allow to:
-
-1. Save workspace on the server after a signup phase
-2. Export the entire workspace as a Zip file
+Every few seconds the workspace is saved on your browser local storage. Also, you can export the entire workspace as JSON file and import it back. 
 
 [paragraph]: https://package.elm-lang.org/packages/mdgriffith/elm-ui/latest/Element#paragraph
 [input]: https://package.elm-lang.org/packages/mdgriffith/elm-ui/latest/Element-Input
