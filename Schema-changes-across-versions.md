@@ -12,9 +12,13 @@ A **minor change** is considered as such when:
 * A new record field is added
 * A new custom type variant is added or a _unused_ custom type variant is removed
 
-Every MAJOR schema change requires to adjust decoders in a significant way, so we should try to minimize such changes or at least to group those into a major schema version bump.
+Every MAJOR schema change increase version number and requires to adjust decoders in a significant way, so we should try to minimise such changes or at least to group those into a major schema version bump.
 
 **Note**: With `elm-codec` we can add new fields using `Maybe`'s or `withDefault`: e.g. https://ellie-app.com/htX8jTy7nMta1
+
+## Version 0.4.3
+
+* Minor change: new `SliderNode` variant
 
 ## Version 0.4.2
 
