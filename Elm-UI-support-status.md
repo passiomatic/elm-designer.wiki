@@ -69,5 +69,7 @@ Currently Elm Designer supports the following Elm UI elements and styling proper
 * ❌ Text fields autofill hint (`username`, `email`, etc.) 
 * ❌ Overflow content behavior (`clip*`and `scrollbar*`)
 
-## Properties mapping between Elm UI elements and designer tree nodes:
+## Elm UI and designer 
+
+Properties mapping between Elm UI elements and designer tree nodes:
 https://docs.google.com/spreadsheets/d/1s49186vcudtztkYbsqHpwb9SJyeEwuRoor5S9OowW40/edit?usp=sharing
